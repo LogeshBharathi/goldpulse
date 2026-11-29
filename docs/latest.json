@@ -14,17 +14,17 @@
     "model": "beta",
     "move_pct": 0.0,
     "premium": null,
-    "range_hi": 11835,
-    "range_lo": 11605,
+    "range_hi": 11836,
+    "range_lo": 11604,
     "range_method": "80% of recent misses, 10 days",
     "raw_estimate": 11720.0,
     "reference_intl_inr_per_g": 10923.481,
-    "reference_time_ist": "2026-11-28T09:00:00+05:30",
+    "reference_time_ist": "2026-11-29T09:00:00+05:30",
     "rounded_estimate": 11720
   },
   "champion": "beta",
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "g1": 11720,
     "g10": 117200,
     "g100": 1172000,
@@ -35,6 +35,6 @@
     "evening": null,
     "final": null
   },
-  "updated_at_ist": "2026-11-28T22:36:08+05:30",
+  "updated_at_ist": "2026-11-29T19:28:47+05:30",
   "yesterday_check": null
 }

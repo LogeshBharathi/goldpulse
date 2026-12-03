@@ -8,19 +8,19 @@
   "calc": {
     "beta": 0.996068,
     "board_today_1g": 11755,
-    "latest_intl_inr_per_g": 11208.9453,
-    "latest_price_time_ist": "2026-12-03T15:00:00+05:30",
+    "latest_intl_inr_per_g": 11237.6923,
+    "latest_price_time_ist": "2026-12-03T21:00:00+05:30",
     "market_closed": false,
     "model": "beta",
-    "move_pct": 2.1415,
+    "move_pct": 2.4035,
     "premium": null,
-    "range_hi": 12079,
-    "range_lo": 11933,
+    "range_hi": 12109,
+    "range_lo": 11964,
     "range_method": "80% of recent misses, 10 days",
-    "raw_estimate": 12005.7454,
+    "raw_estimate": 12036.4173,
     "reference_intl_inr_per_g": 10973.9368,
     "reference_time_ist": "2026-12-03T09:00:00+05:30",
-    "rounded_estimate": 12006
+    "rounded_estimate": 12036
   },
   "champion": "beta",
   "today": {
@@ -32,9 +32,20 @@
     "source": "goodreturns"
   },
   "tomorrow": {
-    "evening": null,
+    "evening": {
+      "date": "2026-12-04",
+      "estimate": 12036,
+      "g10": 120360,
+      "g100": 1203600,
+      "hi": 12109,
+      "kind": "evening",
+      "lo": 11964,
+      "made_at_ist": "2026-12-03T23:50:42+05:30",
+      "model": "beta",
+      "pavun": 96288
+    },
     "final": null
   },
-  "updated_at_ist": "2026-12-03T16:02:53+05:30",
+  "updated_at_ist": "2026-12-03T23:50:44+05:30",
   "yesterday_check": null
 }

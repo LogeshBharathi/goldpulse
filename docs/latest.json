@@ -6,35 +6,35 @@
     "scored_days": 11
   },
   "calc": {
-    "beta": 0.997034,
-    "board_today_1g": 11485,
-    "latest_intl_inr_per_g": 10672.6366,
-    "latest_price_time_ist": "2026-12-30T21:00:00+05:30",
+    "beta": 0.997389,
+    "board_today_1g": 11550,
+    "latest_intl_inr_per_g": 10701.6263,
+    "latest_price_time_ist": "2026-12-31T15:00:00+05:30",
     "market_closed": false,
     "model": "beta",
-    "move_pct": -0.585,
+    "move_pct": -1.1626,
     "premium": null,
-    "range_hi": 11491,
-    "range_lo": 11345,
+    "range_hi": 11493,
+    "range_lo": 11339,
     "range_method": "80% of recent misses, 11 days",
-    "raw_estimate": 11418.0101,
-    "reference_intl_inr_per_g": 10735.4407,
-    "reference_time_ist": "2026-12-30T09:00:00+05:30",
-    "rounded_estimate": 11418
+    "raw_estimate": 11416.0746,
+    "reference_intl_inr_per_g": 10827.5028,
+    "reference_time_ist": "2026-12-31T09:00:00+05:30",
+    "rounded_estimate": 11416
   },
   "champion": "beta",
   "today": {
-    "date": "2026-12-30",
-    "g1": 11485,
-    "g10": 114850,
-    "g100": 1148500,
-    "pavun": 91880,
+    "date": "2026-12-31",
+    "g1": 11550,
+    "g10": 115500,
+    "g100": 1155000,
+    "pavun": 92400,
     "source": "bankbazaar"
   },
   "tomorrow": {
     "evening": null,
     "final": null
   },
-  "updated_at_ist": "2026-12-30T21:55:24+05:30",
+  "updated_at_ist": "2026-12-31T18:23:18+05:30",
   "yesterday_check": null
 }

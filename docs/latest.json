@@ -6,7 +6,7 @@
     "scored_days": 11
   },
   "calc": {
-    "beta": 0.997388,
+    "beta": 0.997387,
     "board_today_1g": 11550,
     "latest_intl_inr_per_g": 10780.9563,
     "latest_price_time_ist": "2026-12-31T20:00:00+05:30",
@@ -35,6 +35,6 @@
     "evening": null,
     "final": null
   },
-  "updated_at_ist": "2027-01-01T18:56:18+05:30",
+  "updated_at_ist": "2027-01-01T20:44:51+05:30",
   "yesterday_check": null
 }
